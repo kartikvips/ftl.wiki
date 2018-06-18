@@ -58,29 +58,29 @@ In addition to the webpack entry file, there will be five categories of scripts 
 ### Implementation Timeline
 
 **Over the weekend**:
-- [] Learned how to build games using javascript and using canvas.
+- [ ] Learned how to build games using javascript and using canvas.
 
 **Day 1**: Set up the skeleton, webpack, and have general direction moving forward on the project, and start on player movement logic.
 
-- [] Get `webpack` serving files and frame out index.html
-- [] Learn enough canvas animation to render games properly 
+- [ ] Get `webpack` serving files and frame out index.html
+- [ ] Learn enough canvas animation to render games properly 
 
 **Day 2**: Set up game logic for player movement and set up one level
 
-- [] Set up player.js and get player to move accordingly with the right physics 
-- [] Set up board.js and get one level
+- [ ] Set up player.js and get player to move accordingly with the right physics 
+- [ ] Set up board.js and get one level
 
 **Day 3**: Set up logic for coins and counting coins and implement sound
 
-- [] Create coins.js
-- [] Create player.js
-- [] Learn how to implement music into the game
+- [ ] Create coins.js
+- [ ] Create player.js
+- [ ] Learn how to implement music into the game
 
 
 **Day 4**: Get sound to work and install modals
 
-- [] Create controls for game speed, stop, start, restart, reset
-- [] Have a styled `Canvas`, nice looking controls and title
+- [ ] Create controls for game speed, stop, start, restart, reset
+- [ ] Have a styled `Canvas`, nice looking controls and title
 
 
 ### Bonus features
